@@ -122,6 +122,12 @@ public sealed partial class HomeViewModel : ViewModelBase, IProgress<int>
                 return;
             }
 
+            if (alphaV3)
+            {
+                LauncherStatus = "Downloading legacy visuals...";
+                await LegacyVisualsAssets.EnsureAsync(new Progress<int>(value => LauncherStatus = $"Downloading legacy visuals... {value}%"));
+            }
+
             if (FlarialClient.IsRunning)
             {
                 await ClientAlreadyInjectedDialog._.ShowAsync();
