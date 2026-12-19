@@ -7,7 +7,7 @@ commit, so no game content is stored in this repository or the launcher.
 
   --v116     vanilla resource pack 1.16.40 (ZtechNetwork/MCBVanillaResourcePack 9e715f0)
   --v118     vanilla resource pack 1.18.0  (ZtechNetwork/MCBVanillaResourcePack 681c5b1)
-  --current  vanilla resource pack the client targets (Mojang/bedrock-samples, resource_pack/)
+  --current  vanilla resource pack the client targets (Mojang/bedrock-samples 8f675ac, resource_pack/)
 
 A file is listed only when the same path exists in the current pack and
 differs, so the client replaces files instead of adding new ones. Textures also
@@ -26,6 +26,8 @@ from pathlib import Path
 SOURCES = {
     "1.16.40": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/9e715f08142b972bacfdc2230db1965335ad7b25/",
     "1.18.0": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/681c5b1d804c84879775e1341c5a9eec3e0640f4/",
+    # Mojang/bedrock-samples v1.26.70.3: the game itself keeps its packs in an archive.
+    "current": "https://raw.githubusercontent.com/Mojang/bedrock-samples/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/",
 }
 
 THIRD_PERSON_118 = [
@@ -44,6 +46,7 @@ FIRST_PERSON_118 = [
 ]
 SWING_116 = ["animation.player.first_person.attack_rotation"]
 HAND_BOB_116 = ["animation.player.first_person.walk"]
+BASE_POSE = ["animation.player.first_person.base_pose"]
 PARTICLES_118 = ["basic_crit", "critical_hit", "totem", "totem_manual", "breaking_item_icon", "breaking_item_terrain"]
 
 
@@ -99,7 +102,7 @@ def main() -> None:
                         default=Path(__file__).resolve().parents[2] / "src/Flarial.Runtime/Resources/LegacyVisuals.json")
     args = parser.parse_args()
 
-    roots = {"1.16.40": args.v116, "1.18.0": args.v118}
+    roots = {"1.16.40": args.v116, "1.18.0": args.v118, "current": args.current}
     current = animation_files(args.current)
     located = {version: animation_files(root) for version, root in roots.items()}
     files: dict[tuple[str, str], None] = {}
@@ -133,7 +136,8 @@ def main() -> None:
 
     features["firstPerson118"] = {"animations": animations("1.18.0", FIRST_PERSON_118), "files": []}
     features["swing116"] = {"animations": animations("1.16.40", SWING_116), "files": []}
-    features["handBob116"] = {"animations": animations("1.16.40", HAND_BOB_116), "files": []}
+    features["handBob116"] = {"animations": animations("1.16.40", HAND_BOB_116) | animations("current", BASE_POSE),
+                              "files": []}
 
     entries = []
     total = 0

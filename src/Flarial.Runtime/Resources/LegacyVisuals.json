@@ -2,7 +2,8 @@
  "version": 1,
  "sources": {
   "1.16.40": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/9e715f08142b972bacfdc2230db1965335ad7b25/",
-  "1.18.0": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/681c5b1d804c84879775e1341c5a9eec3e0640f4/"
+  "1.18.0": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/681c5b1d804c84879775e1341c5a9eec3e0640f4/",
+  "current": "https://raw.githubusercontent.com/Mojang/bedrock-samples/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/"
  },
  "features": {
   "look118": {
@@ -1257,7 +1258,8 @@
   },
   "handBob116": {
    "animations": {
-    "animation.player.first_person.walk": "1.16.40"
+    "animation.player.first_person.walk": "1.16.40",
+    "animation.player.first_person.base_pose": "current"
    },
    "files": []
   }
@@ -3104,6 +3106,12 @@
    "path": "textures/items/tipped_arrow_wither.png",
    "size": 261,
    "sha256": "cab8ca85043cba8bf8418195304395eab47d0d95baa144cbdabf9b0588a92b8f"
+  },
+  {
+   "source": "current",
+   "path": "animations/player_firstperson.animation.json",
+   "size": 12942,
+   "sha256": "a64411edd536f9497fb9b5758b18cee7ba7aefd9e792716e30a18d7e92687847"
   }
  ]
 }
