@@ -289,7 +289,7 @@ public class XboxRelay : IDisposable
 }
 '@
 
-# Microsoft's answer to https://title.mgt.xboxlive.com/titles/default/endpoints?type=1 on 27 September 2026
+# Microsoft's answer to https://title.mgt.xboxlive.com/titles/default/endpoints?type=1 on 22 December 2026
 $savedList = @'
 {"EndPoints":[
 {"Protocol":"https","Host":"musicdelivery-ssl.xboxlive.com","HostType":"fqdn","RelyingParty":"http://music.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
@@ -318,6 +318,8 @@ $savedList = @'
 {"Protocol":"https","Host":"settings.xboxlive.com","HostType":"fqdn","RelyingParty":"http://xboxlive.com","TokenType":"JWT","ServerCertIndex":[0,1],"SignaturePolicyIndex":1},
 {"Protocol":"https","Host":"*.experimentation.xboxlive.com","HostType":"wildcard","RelyingParty":"http://experimentation.xboxlive.com/","TokenType":"JWT","SignaturePolicyIndex":1},
 {"Protocol":"https","Host":"*.xboxlive.com","HostType":"wildcard","RelyingParty":"http://xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
+{"Protocol":"https","Host":"*.xbox.com","HostType":"wildcard","RelyingParty":"rp://amsshop-stage2.xbox.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"xboxdesignlab.xbox.com","HostType":"fqdn","RelyingParty":"rp://xboxdesignlab.xbox.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"xboxlive.com","HostType":"fqdn","RelyingParty":"http://xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"http","Host":"*.xboxlive.com","HostType":"wildcard"},
 {"Protocol":"https","Host":"xaaa.bbtv.cn","HostType":"fqdn","Path":"/xboxsms/OOBEService/AuthorizationStatus","RelyingParty":"http://bestvrp.bestv.com/","SubRelyingParty":"http://www.bestv.com.cn/","TokenType":"JWT","SignaturePolicyIndex":0},
@@ -334,6 +336,7 @@ $savedList = @'
 {"Protocol":"https","Host":"account.microsoft.com","HostType":"fqdn","RelyingParty":"http://mp.microsoft.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"*.account.microsoft.com","HostType":"wildcard","RelyingParty":"http://mp.microsoft.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"licensing.mp.microsoft.com","HostType":"fqdn","RelyingParty":"http://licensing.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
+{"Protocol":"https","Host":"*.licensing.commerce.microsoft.com","HostType":"wildcard","RelyingParty":"http://licensing.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"collections.mp.microsoft.com","HostType":"fqdn","RelyingParty":"http://licensing.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"api.twitch.tv","HostType":"fqdn","RelyingParty":"https://twitchxboxrp.twitch.tv/","TokenType":"JWT"},
 {"Protocol":"https","Host":"xdes.xboxlive.com","HostType":"fqdn","RelyingParty":"http://xdes.xboxlive.com/","TokenType":"JWT"},
@@ -347,7 +350,9 @@ $savedList = @'
 {"Protocol":"https","Host":"*.gssv-play-prod.xboxlive.com","HostType":"wildcard","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"gssv-play-prod.xboxlive.com","HostType":"fqdn","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"*.gssv-play-test.xboxlive.com","HostType":"wildcard","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"gssv-play-test.xboxlive.com","HostType":"fqdn","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"*.gssv-play-int.xboxlive.com","HostType":"wildcard","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"gssv-play-int.xboxlive.com","HostType":"fqdn","RelyingParty":"http://gssv.xboxlive.com/","TokenType":"JWT"},
 {"Protocol":"https","Host":"*.gssv-play-prod.xboxlive.com","HostType":"wildcard","Path":"/v5/sessions/cloud","RelyingParty":"http://connect.gssv.xboxlive.com/","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"*.gssv-play-test.xboxlive.com","HostType":"wildcard","Path":"/v5/sessions/cloud","RelyingParty":"http://connect.gssv.xboxlive.com/","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"*.gssv-play-int.xboxlive.com","HostType":"wildcard","Path":"/v5/sessions/cloud","RelyingParty":"http://connect.gssv.xboxlive.com/","TokenType":"JWT","SignaturePolicyIndex":0},
@@ -376,9 +381,6 @@ $savedList = @'
 {"Protocol":"https","Host":"gamingconsent-staging.xboxlive.com","HostType":"fqdn","RelyingParty":"http://gamingconsent.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"gamingconsent.xboxlive.com","HostType":"fqdn","RelyingParty":"http://gamingconsent.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"*.sucu.xboxlive.com","HostType":"wildcard","RelyingParty":"http://update.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0},
-{"Protocol":"https","Host":"xai.xboxservices.com","HostType":"fqdn","RelyingParty":"rp://xai.xboxservices.com/","TokenType":"JWT","SignaturePolicyIndex":0},
-{"Protocol":"https","Host":"int.xai.xboxservices.com","HostType":"fqdn","RelyingParty":"rp://ppe.xai.xboxservices.com/","TokenType":"JWT","SignaturePolicyIndex":0},
-{"Protocol":"https","Host":"test.xai.xboxservices.com","HostType":"fqdn","RelyingParty":"rp://ppe.xai.xboxservices.com/","TokenType":"JWT","SignaturePolicyIndex":0},
 {"Protocol":"https","Host":"xgrant.xboxlive.com","HostType":"fqdn","RelyingParty":"rp://rewards.xboxlive.com","TokenType":"JWT","SignaturePolicyIndex":0}
 ],
 "SignaturePolicies":[{"Version":1,"SupportedAlgorithms":["ES256"],"MaxBodyBytes":8192,"SupportedSignatureTypes":["XBL"]},{"Version":1,"SupportedAlgorithms":["ES256"],"MaxBodyBytes":2147483647,"SupportedSignatureTypes":["XBL"]},{"Version":2,"SupportedAlgorithms":["ES256"],"MaxBodyBytes":0,"SupportedSignatureTypes":["DPoP","XBL"]}],
