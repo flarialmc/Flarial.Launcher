@@ -7,6 +7,7 @@ using Avalonia.Collections;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Platform.Storage;
 using Flarial.Launcher.Controls.SegmentedBar;
+using Flarial.Launcher.Dialogs.Metadata;
 using Flarial.Launcher.Management;
 using Flarial.Launcher.Models;
 using Flarial.Runtime.Identity;
@@ -114,6 +115,7 @@ public sealed partial class SettingsGeneralViewModel : ViewModelBase
     public ReactiveCommand<RxVoid, RxVoid> Open { get; }
     public ReactiveCommand<RxVoid, RxVoid> Login { get; }
     public ReactiveCommand<RxVoid, RxVoid> Logout { get; }
+    public ReactiveCommand<RxVoid, RxVoid> FixXboxSignIn { get; }
     public ReactiveCommand<RxVoid, RxVoid> OpenClientV2Folder { get; }
     public ReactiveCommand<RxVoid, RxVoid> OpenClientV3Folder { get; }
     public ReactiveCommand<RxVoid, RxVoid> OpenLauncherFolder { get; }
@@ -129,6 +131,12 @@ public sealed partial class SettingsGeneralViewModel : ViewModelBase
             var path = files[0].TryGetLocalPath()!;
             CustomDllPath = _settings.CustomDllPath = path;
         }
+    }
+
+    async Task OnFixXboxSignInAsync()
+    {
+        if (await XboxSignInFixDialog._.ShowAsync())
+            await XboxSignInFix.RunAsync();
     }
 
     void OnOpenLauncherFolder() => NativeMethods.ShellExecute(".");
@@ -184,6 +192,7 @@ public sealed partial class SettingsGeneralViewModel : ViewModelBase
         Open = ReactiveCommand.CreateFromTask(OnOpenAsync);
         Login = ReactiveCommand.CreateFromTask(OnLoginAsync);
         Logout = ReactiveCommand.CreateFromTask(OnLogoutAsync);
+        FixXboxSignIn = ReactiveCommand.CreateFromTask(OnFixXboxSignInAsync);
         OpenClientV2Folder = ReactiveCommand.Create(OnOpenClientV2Folder);
         OpenClientV3Folder = ReactiveCommand.Create(OnOpenClientV3Folder);
         OpenLauncherFolder = ReactiveCommand.Create(OnOpenLauncherFolder);
