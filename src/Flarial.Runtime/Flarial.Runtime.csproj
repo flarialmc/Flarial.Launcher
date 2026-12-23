@@ -20,6 +20,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Resources\LegacyVisuals.json" LogicalName="Flarial.Runtime.Resources.LegacyVisuals.json" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.371" />
   </ItemGroup>
 

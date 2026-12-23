@@ -1,0 +1,3117 @@
+{
+ "version": 1,
+ "sources": {
+  "1.16.40": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/9e715f08142b972bacfdc2230db1965335ad7b25/",
+  "1.18.0": "https://raw.githubusercontent.com/ZtechNetwork/MCBVanillaResourcePack/681c5b1d804c84879775e1341c5a9eec3e0640f4/",
+  "current": "https://raw.githubusercontent.com/Mojang/bedrock-samples/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/"
+ },
+ "features": {
+  "look118": {
+   "animations": {
+    "animation.humanoid.damage_nearby_mobs": "1.18.0",
+    "animation.humanoid.move": "1.18.0",
+    "animation.humanoid.riding.legs": "1.18.0",
+    "animation.humanoid.sneaking": "1.18.0",
+    "animation.humanoid.swimming": "1.18.0",
+    "animation.player.glide": "1.18.0",
+    "animation.player.move.legs": "1.18.0",
+    "animation.player.move.legs.inverted": "1.18.0",
+    "animation.player.move.legs.single": "1.18.0",
+    "animation.player.move.legs.stationary": "1.18.0",
+    "animation.player.riding.legs": "1.18.0",
+    "animation.player.sneaking": "1.18.0",
+    "animation.player.sneaking.inverted": "1.18.0",
+    "animation.player.swim": "1.18.0",
+    "animation.player.swim.legs": "1.18.0",
+    "animation.player.swim.legs.single": "1.18.0",
+    "animation.player.swim.legs.stationary": "1.18.0",
+    "animation.player.attack.rotations": "1.18.0"
+   },
+   "files": [
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/barrel_bottom.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/brewing_stand.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/brewing_stand_base.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/brick.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/carrots_stage_3.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cartography_table_side1.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cartography_table_side2.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cartography_table_side3.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cartography_table_top.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cave_vines_body.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cave_vines_body_berries.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/chiseled_nether_bricks.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cocoa_stage_0.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cocoa_stage_1.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/comparator_on.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/cracked_nether_bricks.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/door_iron_upper.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/door_wood_upper.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/end_rod.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/endframe_side.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/glass_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/glass_pane_top.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/glass_red.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/grass_path_side.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/hay_block_side.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/jukebox_side.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/jukebox_top.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/lectern_base.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/log_big_oak_top.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/missing_tile.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/mycelium_side.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/nether_brick.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/red_nether_brick.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/scaffolding_bottom.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/scaffolding_side.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/scaffolding_top.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/stripped_dark_oak_log.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/stripped_spruce_log.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/blocks/stripped_spruce_log_top.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_black.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_brown.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_cyan.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_gray.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_green.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_light_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_lime.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_magenta.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_orange.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_pink.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_purple.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_red.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_silver.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_white.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/bed_yellow.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_acacia.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_birch.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_darkoak.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_jungle.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_oak.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/boat_spruce.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/campfire.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_acacia.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_birch.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_dark_oak.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_iron.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_jungle.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_spruce.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/door_wood.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_black_new.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_blue_new.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_brown_new.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_cyan.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_gray.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_green.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_light_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_lime.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_magenta.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_orange.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_pink.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_purple.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_red.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_silver.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_white_new.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/dye_powder_yellow.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/glow_item_frame.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/item_frame.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/lodestonecompass_atlas.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/lodestonecompass_item.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_empty.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_filled.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_locked.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_mansion.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_monument.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/map_nautilus.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_blindness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_damageBoost.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_drinkable.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_fireResistance.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_harm.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_heal.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_invisibility.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_jump.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_levitation.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_damageBoost.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_fireResistance.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_harm.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_heal.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_invisibility.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_jump.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_luck.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_moveSlowdown.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_moveSpeed.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_nightVision.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_poison.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_regeneration.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_slowFall.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_turtleMaster.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_waterBreathing.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_weakness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_lingering_wither.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_moveSlowdown.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_moveSpeed.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_nightVision.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_poison.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_regeneration.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_resistance.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_saturation.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_slowFall.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_blindness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_damageBoost.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_fireResistance.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_harm.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_heal.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_invisibility.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_jump.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_levitation.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_moveSlowdown.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_moveSpeed.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_nightVision.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_poison.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_regeneration.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_resistance.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_saturation.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_slowFall.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_turtleMaster.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_waterBreathing.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_weakness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_splash_wither.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_turtleMaster.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_waterBreathing.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_weakness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/potion_bottle_wither.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/seeds_beetroot.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/seeds_melon.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_acacia.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_birch.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_crimson.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_darkoak.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_jungle.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_spruce.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/sign_warped.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/soul_campfire.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_fireres.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_harm.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_healing.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_invisibility.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_leaping.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_luck.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_nightvision.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_poison.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_regen.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_slow.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_slowfalling.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_strength.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_swift.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_turtlemaster.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_waterbreathing.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_weakness.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/items/tipped_arrow_wither.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/armor_stand.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/axolotl/axolotl_wild.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/chest/double_normal.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/chest/trapped_double.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/glow_squid/glow_squid.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/armor/horse_armor_diamond.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/armor/horse_armor_gold.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/donkey.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/horse_markings_blackdots.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/horse_skeleton.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/horse_zombie.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/horse2/mule.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/illager/evoker.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/llama/llama.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/llama/llama_brown.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/llama/llama_creamy.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/llama/llama_gray.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/llama/llama_white.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/parrot/parrot_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/parrot/parrot_green.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/parrot/parrot_grey.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/parrot/parrot_red_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/parrot/parrot_yellow_blue.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/vindicator.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/witch.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/wither_boss/wither.png"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/wolf/wolf_tame.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie/drowned.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/armorer.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/butcher.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/cartographer.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/cleric.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/farmer.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/fisherman.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/fletcher.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/leatherworker.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/librarian.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/nitwit.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/shepherd.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/stonemason.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/toolsmith.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/entity/zombie_villager2/professions/weaponsmith.tga"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/basic_crit.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/critical_hit.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/totem.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/totem_manual.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/breaking_item_icon.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "particles/breaking_item_terrain.json"
+    }
+   ]
+  },
+  "sky118": {
+   "animations": {},
+   "files": [
+    {
+     "source": "1.18.0",
+     "path": "fogs/bamboo_jungle_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/bamboo_jungle_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/basalt_deltas_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/beach_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/birch_forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/birch_forest_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/cold_beach_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/cold_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/cold_taiga_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/cold_taiga_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/cold_taiga_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/crimson_forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/deep_cold_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/deep_frozen_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/deep_lukewarm_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/deep_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/deep_warm_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/default_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/desert_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/desert_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/extreme_hills_edge_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/extreme_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/extreme_hills_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/extreme_hills_plus_trees_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/extreme_hills_plus_trees_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/flower_forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/forest_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/frozen_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/frozen_river_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/hell_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/ice_mountains_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/ice_plains_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/ice_plains_spikes_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/jungle_edge_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/jungle_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/jungle_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/jungle_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/lukewarm_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mega_spruce_taiga_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mega_spruse_taiga_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mega_taiga_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mega_taiga_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mega_taiga_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mesa_bryce_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mesa_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mesa_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mesa_plateau_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mesa_plateau_stone_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mushroom_island_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/mushroom_island_shore_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/plains_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/river_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/roofed_forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/savanna_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/savanna_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/savanna_plateau_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/soulsand_valley_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/stone_beach_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/sunflower_plains_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/swampland_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/swampland_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/taiga_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/taiga_hills_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/taiga_mutated_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/the_end_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/warm_ocean_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "fogs/warped_forest_fog_setting.json"
+    },
+    {
+     "source": "1.18.0",
+     "path": "textures/environment/clouds.png"
+    }
+   ]
+  },
+  "firstPerson118": {
+   "animations": {
+    "animation.player.first_person.breathing_bob": "1.18.0",
+    "animation.player.first_person.swap_item": "1.18.0",
+    "animation.shield.wield_off_hand_first_person_blocking": "1.18.0",
+    "animation.shield.wield_main_hand_first_person_blocking": "1.18.0",
+    "animation.bow.wield": "1.18.0",
+    "animation.bow.wield_first_person_pull": "1.18.0"
+   },
+   "files": []
+  },
+  "swing116": {
+   "animations": {
+    "animation.player.first_person.attack_rotation": "1.16.40"
+   },
+   "files": []
+  },
+  "handBob116": {
+   "animations": {
+    "animation.player.first_person.walk": "1.16.40",
+    "animation.player.first_person.base_pose": "current"
+   },
+   "files": []
+  }
+ },
+ "files": [
+  {
+   "source": "1.16.40",
+   "path": "animations/player_firstperson.animation.json",
+   "size": 6633,
+   "sha256": "ac1b9b8dd3af418019cd74e0e90ec90e13ef4a9355baf33653d8519fa613bc62"
+  },
+  {
+   "source": "1.18.0",
+   "path": "animations/bow.animation.json",
+   "size": 776,
+   "sha256": "f62971321a050131c60f9c56040d13697a31da118468f31c929c2d702eb59ae3"
+  },
+  {
+   "source": "1.18.0",
+   "path": "animations/humanoid.animation.json",
+   "size": 9435,
+   "sha256": "928891ec578ed1e8795c2ddabd95b206d10b94248a6f15e2ae65b96085b46b56"
+  },
+  {
+   "source": "1.18.0",
+   "path": "animations/player.animation.json",
+   "size": 11988,
+   "sha256": "237a056b665b986ff5a869415c0709381ee56ba558de240e0735d9ac6cecd307"
+  },
+  {
+   "source": "1.18.0",
+   "path": "animations/player_firstperson.animation.json",
+   "size": 8349,
+   "sha256": "be3c1fae3c13a927cdf5d384691a67e5aa2192418c2ca648cbebba7296413ec9"
+  },
+  {
+   "source": "1.18.0",
+   "path": "animations/shield.animation.json",
+   "size": 2889,
+   "sha256": "4d6d145e11aec878d306cbb076d18db11254211488700dbbe127f36300eb6148"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/bamboo_jungle_fog_setting.json",
+   "size": 317,
+   "sha256": "0e57cd4e19f6245826fd216db4f3d8b43b481990fafd41ecb70f72baa298fb8f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/bamboo_jungle_hills_fog_setting.json",
+   "size": 325,
+   "sha256": "56885ccbce4716f6ae2158807cfe3d69a027a843d8494b4b9c229e68b24b204e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/basalt_deltas_fog_setting.json",
+   "size": 619,
+   "sha256": "a450439e9dcdd2a5530dbebb305f3a4b098277891ddec489c652629e61dbaa06"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/beach_fog_setting.json",
+   "size": 312,
+   "sha256": "0f625a4db32dd445cc2791b5899c3472ae5a7524bb776a2987de8f15a818fa9d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/birch_forest_fog_setting.json",
+   "size": 318,
+   "sha256": "59b49c3d80cbf8b8603c80f6058f755eef772b5a62828bea06a14712e5648782"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/birch_forest_hills_fog_setting.json",
+   "size": 324,
+   "sha256": "cb9e8328a17974d6f43d92cee17c58759d2cdf9686d68557a5977f9ce7e43695"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/cold_beach_fog_setting.json",
+   "size": 316,
+   "sha256": "72c35e91240cd5cfa58aed0ccaec5cac9fc5386ba84d6170f1223c6fa2a5b503"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/cold_ocean_fog_setting.json",
+   "size": 316,
+   "sha256": "61436d88bbba23ea2f1f96011f78808ee8415835d14d1aac9fd4f82d56859c79"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/cold_taiga_fog_setting.json",
+   "size": 316,
+   "sha256": "ec286dfb864e04f7e16e27be82231103f6d4b312c61064233ce7eb1333bb96cd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/cold_taiga_hills_fog_setting.json",
+   "size": 324,
+   "sha256": "431b26b3df4bf22bd72b09abe5d0a0c89e5f8d700dec7a6d44cb3aaa6db82680"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/cold_taiga_mutated_fog_setting.json",
+   "size": 324,
+   "sha256": "e42f23aea529962e4691a29fa17c12a23cac109a1cf4e0ed9943ddc3bbd37ed7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/crimson_forest_fog_setting.json",
+   "size": 620,
+   "sha256": "4589f26120cb84694ef75d6ddbcea0b4e971a8c05f038d04b4491ae2670dd071"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/deep_cold_ocean_fog_setting.json",
+   "size": 321,
+   "sha256": "7e6d7d4c7126147e323654f18f71b197bd2cacdbab71d9b73159450787bcfd29"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/deep_frozen_ocean_fog_setting.json",
+   "size": 323,
+   "sha256": "1de73d5d52cde16a57900bc5a4fd0c70f35a9d91e15e8929b6941dddccaed90c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/deep_lukewarm_ocean_fog_setting.json",
+   "size": 325,
+   "sha256": "2e392228a41eeb0c80a943d314bda7f86688d38116ab526ace7e8526432c756f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/deep_ocean_fog_setting.json",
+   "size": 316,
+   "sha256": "01d69f28c610eb7224ffcdce0387dd9343d5306dd6d9fb9cf4dcccf99903a2e5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/deep_warm_ocean_fog_setting.json",
+   "size": 321,
+   "sha256": "8fa379c1ae98211d79ef02f9b1a821dc56ad1ad83eb962d2583d95cfa2c6f577"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/default_fog_setting.json",
+   "size": 917,
+   "sha256": "fbee34f0e4c5c2ba1e7949af045b52e5c603f9e02aede28b24676d4dea44617a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/desert_fog_setting.json",
+   "size": 312,
+   "sha256": "a125ab983faf058a7a6bfcc2c82b27c4473ef5709ec6fbf9aed85708352ab92c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/desert_hills_fog_setting.json",
+   "size": 318,
+   "sha256": "18e56e236e4c9bd4e3ca03bf1519be340fe556152ba915aff9b381b5793b944d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/extreme_hills_edge_fog_setting.json",
+   "size": 324,
+   "sha256": "58d4130770ac5c512c20891b3dab35917e438a8480d08312bdd346fa647c09ba"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/extreme_hills_fog_setting.json",
+   "size": 319,
+   "sha256": "bb56bb0fd66044e50cca8835f7d186a590c7d24310f78cad7a5eaa696eb7e108"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/extreme_hills_mutated_fog_setting.json",
+   "size": 327,
+   "sha256": "da34905915b0a0d3fdd87ec850963e583407a48af9143b99058a90a0bfc1348b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/extreme_hills_plus_trees_fog_setting.json",
+   "size": 330,
+   "sha256": "9ce214c2fd26e99ed707c18378a035dfb972571687dd0cccff4503964f505682"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/extreme_hills_plus_trees_mutated_fog_setting.json",
+   "size": 338,
+   "sha256": "309c51e8242f41a1c9ff2e05c12bcf8701838ea02ba0017f4458912364f83822"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/flower_forest_fog_setting.json",
+   "size": 319,
+   "sha256": "2637ce6196d397f1a2541683ad060917744035d82102f3ed0a20253edd9e79f0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/forest_fog_setting.json",
+   "size": 312,
+   "sha256": "1cb4a3bafd012be255c502dd1ee3f521a3a6fa9f70a7b6d65b94be070c1b3b8e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/forest_hills_fog_setting.json",
+   "size": 318,
+   "sha256": "86296ad3997ddb3544f217531e6c5583934f8456d2c48c520e057be75aadc227"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/frozen_ocean_fog_setting.json",
+   "size": 318,
+   "sha256": "f0abfea4ba44eaf83e67032d7109d6ba607d260cfbbc7588e8b0917ea3a1af42"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/frozen_river_fog_setting.json",
+   "size": 318,
+   "sha256": "b4c35ecd7154dd0ee1118dc2c3294c6ca7e6c71e2d77c1114286d56cd0764970"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/hell_fog_setting.json",
+   "size": 610,
+   "sha256": "50e39e544c6cdb3815b3484600f5fa140645d1da3216e7b3619cbfb1db244599"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/ice_mountains_fog_setting.json",
+   "size": 319,
+   "sha256": "947011096486e7aca4e89fee072713074e2f43954eee5981f9e99cd4f56d9192"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/ice_plains_fog_setting.json",
+   "size": 316,
+   "sha256": "c973ec1fab440003c07fcd7b7f1e2d8bdf6bdffa26bce3b997152a0d12471184"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/ice_plains_spikes_fog_setting.json",
+   "size": 323,
+   "sha256": "8bc30725890c340a7860607d5c65732e890b410e2211561d43c61e1751c4dcdd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/jungle_edge_fog_setting.json",
+   "size": 317,
+   "sha256": "fa79fa65b1139b43a99d97cbfc57f0ef411b3656c562f5eced2fe12fb468beab"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/jungle_fog_setting.json",
+   "size": 312,
+   "sha256": "fa9b971d2e8df6ad44e8fa871b27d9e83557b3587baaf8822adef2244122eccb"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/jungle_hills_fog_setting.json",
+   "size": 318,
+   "sha256": "6e233c127fdafc305792eca056a7eda5fec047690a4e6605c3bf9293d851ed13"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/jungle_mutated_fog_setting.json",
+   "size": 320,
+   "sha256": "9c2bdbba8ad5536ff7ecdae9f50847d5e204a8f18f8436c11fa10acade4ae4ff"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/lukewarm_ocean_fog_setting.json",
+   "size": 320,
+   "sha256": "27180f303716d617a3d0461c7c31e8faeb632cc34b94a9415b8989e762c63097"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mega_spruce_taiga_fog_setting.json",
+   "size": 323,
+   "sha256": "2899acb3f22192fe3c96dfd9c6b86b4b13e0dba1e3956b5d7098ffc2c837c09a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mega_spruse_taiga_mutated_fog_setting.json",
+   "size": 331,
+   "sha256": "83d0130a6c8ac9d2136ee660e8a4574675df1d71977d10d94de30b86671c4efa"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mega_taiga_fog_setting.json",
+   "size": 316,
+   "sha256": "dc948ecd1e1f964809f9a8db0943dec10fbd6a6effcf51efa57b153bff267a1f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mega_taiga_hills_fog_setting.json",
+   "size": 322,
+   "sha256": "93b13af58bedb34e0c3be8110ae741556da0b4015a71d3c17aae781e26384bd0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mega_taiga_mutated_fog_setting.json",
+   "size": 324,
+   "sha256": "76f55e9b1109dcad74d8a5e889e81c64befef8b5949cb1940613f3d8e7681f85"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mesa_bryce_fog_setting.json",
+   "size": 316,
+   "sha256": "47196666179dd22a2d697002620f632a3f9baf03826c1667cc666e663ea3298f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mesa_fog_setting.json",
+   "size": 310,
+   "sha256": "55b2626d103fb0c8697f5591ba90324a07bda092c23bb3126cbe1034dd935669"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mesa_mutated_fog_setting.json",
+   "size": 318,
+   "sha256": "ba41d9c1a04a1d7ccdb6bb5bdf11e444eec5ed4e0098d994c8aa79d24eed0313"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mesa_plateau_fog_setting.json",
+   "size": 318,
+   "sha256": "c631a8d3f566333a1c7b55b14a3963fb7358b58174f10cef94f11931680e61aa"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mesa_plateau_stone_fog_setting.json",
+   "size": 324,
+   "sha256": "45a36af12b24dac8eb5c847763e06d9783e50a21a1d2775fe7368c8c1d2ab71b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mushroom_island_fog_setting.json",
+   "size": 321,
+   "sha256": "15646f5479da36b69ce4b6ecc6d93f0fb79bd77d0781d6434bee844f6522c613"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/mushroom_island_shore_fog_setting.json",
+   "size": 327,
+   "sha256": "4ddc13d7fff08b425b63864af91f6c6215bb87ec09ddbef8854bfce906a4eea3"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/ocean_fog_setting.json",
+   "size": 311,
+   "sha256": "6673d247d84a419fd5a0b53aab0bb882bc0258c8be61c3fb0127b5c3f66a32a0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/plains_fog_setting.json",
+   "size": 310,
+   "sha256": "114693c4e933d6d5fe53135ba7428cb92df72756aba2e36f58f549a60282d4e6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/river_fog_setting.json",
+   "size": 311,
+   "sha256": "95e2740b1cccadd622765f7c3d1e4f17c5d6023610c9237accf90248bb40c5f8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/roofed_forest_fog_setting.json",
+   "size": 319,
+   "sha256": "f121d4b97c24a7cdb846aef7ea5f3f63bae7c890b13c7683b8664b9198fca60a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/savanna_fog_setting.json",
+   "size": 313,
+   "sha256": "453a75ea24dddb3a2dc4e19b8d76b5b5fffe7bafd4d1905ddd01160aa3811a96"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/savanna_mutated_fog_setting.json",
+   "size": 321,
+   "sha256": "4628e52cf83b5c39647c725684eec622887e483060838137f17f36ac5c575b09"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/savanna_plateau_fog_setting.json",
+   "size": 321,
+   "sha256": "52f58f408e7b580144d4016535a3e0be21879f6eb84cb7242c9b0a2383e89d36"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/soulsand_valley_fog_setting.json",
+   "size": 621,
+   "sha256": "86b06a0356cb810661ea89a6c4ec5acef6398979fca19eaec80c5e5c328c96ce"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/stone_beach_fog_setting.json",
+   "size": 317,
+   "sha256": "6640a8e35970f8e0083ac014c41423be1f8db9540de45c1ffea56ec2f66956bf"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/sunflower_plains_fog_setting.json",
+   "size": 320,
+   "sha256": "ed3936ab47fbd53902f8be8e104c87a3bceab3a5e8e6aad0cf1b5ca699a9834e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/swampland_fog_setting.json",
+   "size": 313,
+   "sha256": "01c1e77eef3a8ee3f5d1d858818a96276bd234a7131a4eefc78404f7f768d5c4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/swampland_mutated_fog_setting.json",
+   "size": 321,
+   "sha256": "53a2be7cc130ba7ac96319098419880f59c069a397d8e8e0e260f2de92a17d29"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/taiga_fog_setting.json",
+   "size": 311,
+   "sha256": "7bad29da6bc4fc245aa128d473e96aa276c9870f4a1b77cb9c2403b7261ad9e1"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/taiga_hills_fog_setting.json",
+   "size": 317,
+   "sha256": "13a2bcf0ac3cfa071411840951ba89412748fd645c520143696d4aed0b3f404b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/taiga_mutated_fog_setting.json",
+   "size": 319,
+   "sha256": "17eea6bfe91dde514e6603f33c03026f5d3940fd2aefa1906836387048b82a31"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/the_end_fog_setting.json",
+   "size": 461,
+   "sha256": "41ecf97f9605adc2a4188be445fa218b3e16de33ba6ac8b31bc6e381d876f012"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/warm_ocean_fog_setting.json",
+   "size": 316,
+   "sha256": "614923df46db0f0e2aa8c6361f9f69935f7ee2160150c90b04fbb8820700df11"
+  },
+  {
+   "source": "1.18.0",
+   "path": "fogs/warped_forest_fog_setting.json",
+   "size": 619,
+   "sha256": "44ce830222ed32e55949f224b37e74b6e35a61be5a4877ed471890115b70960b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/basic_crit.json",
+   "size": 2084,
+   "sha256": "49eb8522a14285a286bac4baef3ffc7988b8d58e6a13959b85fbadb4bfbd42a5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/breaking_item_icon.json",
+   "size": 2051,
+   "sha256": "2138a57da02e307104d395e1504b54413d944268a7441075b65973dcbaca0b62"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/breaking_item_terrain.json",
+   "size": 2056,
+   "sha256": "c0c8c2a315be3ac20894c3b0d58e34262e252294676308b8b420cc957a9b7076"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/critical_hit.json",
+   "size": 2154,
+   "sha256": "06b57b80ddc83edfd4a3761cc79c0d3a1ec645a3feef4bfd0e1b7cede59cec28"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/totem.json",
+   "size": 1962,
+   "sha256": "8446ac2b81f4ac2f6dda37a975fc5572e41c0ab1b9a8fd03efcfe4509d1c75bd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "particles/totem_manual.json",
+   "size": 1980,
+   "sha256": "d925c6463e4080f7e8ac5dc0981aa8a0633e70244d2c8ffe4ac7a31c20e6043f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/barrel_bottom.png",
+   "size": 291,
+   "sha256": "3a67201e376d261f06854969aab3044b0c3875c64cee10729ba6593c6b9e0c99"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/brewing_stand.png",
+   "size": 357,
+   "sha256": "0af45c0eb600b0f7c48effc390d897229441f3f33679b8c9155958d80b1bc211"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/brewing_stand_base.png",
+   "size": 283,
+   "sha256": "2c0a7cd377f22bc8794c6617d364983c90d69e732ba35b6dad29caa331382c4d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/brick.png",
+   "size": 295,
+   "sha256": "e669e5390431562dbbc6a9422f0ff02036d29c66e223566ce7bd1d645a8dd76a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/carrots_stage_3.png",
+   "size": 276,
+   "sha256": "5e2e15fc139ef4947580c0e65b504d53fc870ba537952b1634225aca31b17a36"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cartography_table_side1.png",
+   "size": 547,
+   "sha256": "f4d9ae992b1258caefac7a7c4454ba7d355a7805163e2a2203bbe6d004dd42a6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cartography_table_side2.png",
+   "size": 647,
+   "sha256": "cbd177cb45778c7777fbce5bee21b34e6f3cd448a8f18efa01a35e621bc71df1"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cartography_table_side3.png",
+   "size": 380,
+   "sha256": "74f1e077c170e0300b610d7cba214c385a39abfb46f3d257385b38a2a0b529c5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cartography_table_top.png",
+   "size": 634,
+   "sha256": "f5e45336bcf55201bd160542c80d192cef8e142db9d226089fb772dc6009a971"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cave_vines_body.png",
+   "size": 540,
+   "sha256": "483831732c2a89907523ced64816e23fcf67fa2b4935c9c6898ccebba8337d37"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cave_vines_body_berries.png",
+   "size": 607,
+   "sha256": "14742e7cbcf734968bf56aa7f1a95c66935b730d29e3577570d3daf0e88c5756"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/chiseled_nether_bricks.png",
+   "size": 285,
+   "sha256": "b7bbdfdcda374cd55bb373baa06c2bf9c75c0ad7bebd1c6793f3bbbab081f1d8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cocoa_stage_0.png",
+   "size": 221,
+   "sha256": "7a89f4c3506b3dfc9720f602445079ba91455c2df4aeca666b0ebce702cc620f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cocoa_stage_1.png",
+   "size": 231,
+   "sha256": "0c7e35289a1a3d517e05a2ccb0d6dc74ef52481aa70ff9989c21b531774673cd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/comparator_on.png",
+   "size": 303,
+   "sha256": "ac4fde8b8845b9abf2d099c00a3fb991511cff642488f0116153818e06d80be0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/cracked_nether_bricks.png",
+   "size": 299,
+   "sha256": "0291f562d572787d2c3384b69fc6e926ca392c6026ffc9f4bec4083d53a6e215"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/door_iron_upper.png",
+   "size": 247,
+   "sha256": "d77fd89dc7432d3e76e6b2c84b7ed8ccc5ac0dc7d972175f86c2bfa1343503ac"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/door_wood_upper.png",
+   "size": 266,
+   "sha256": "526f2d1e0d4066c00eb10eb027ff3e20bbc1af7a82d080fe6950faa69c13b7f6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/end_rod.png",
+   "size": 207,
+   "sha256": "9738aa453b0a98c927da53caec49ee75cab80a2c06cf91d9cbeaf02731e58799"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/endframe_side.png",
+   "size": 311,
+   "sha256": "a00a18ed2481027f6a8d99f0489605c545f199a07cfc9f537d384c75df024fd7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/glass_blue.png",
+   "size": 134,
+   "sha256": "6c52b529f45d9d8cb56a93cf9babed8401346c452ab9bbdce151efe6d398bc62"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/glass_pane_top.png",
+   "size": 149,
+   "sha256": "56465e356ea8c2634c077e06344cf3c853a070496abbb591ee3c1606629dc44a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/glass_red.png",
+   "size": 135,
+   "sha256": "983fc0999c6a317c4f901fc83ed76354dc039996bbd9a34ea73f902356cc97e2"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/grass_path_side.png",
+   "size": 406,
+   "sha256": "dc310f1f989a0c8e9f4263ef9f3cb517303d01a70b9f8af4e4ad053b10061c20"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/hay_block_side.png",
+   "size": 303,
+   "sha256": "992b0bfbe873d17e077fcb8dba2c78b4d1db8a2ea15ae441a794543dff5c5413"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/jukebox_side.png",
+   "size": 241,
+   "sha256": "ee0ed7efcdaf4b5cf430392497a953575a69a20c14316cdb4706ee8ed0e578f5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/jukebox_top.png",
+   "size": 231,
+   "sha256": "e9908f6ee40137d9043670b03d6b7f75e5f87655936eba2c883fcc4412b73d0d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/lectern_base.png",
+   "size": 269,
+   "sha256": "b9360f46cdb56846aff9e02ab6bfdd95712a5e33feb555d774c44aa0d1479abd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/log_big_oak_top.png",
+   "size": 323,
+   "sha256": "244d6fe7ac4d0700418824a2d89113b9238418ff726272708a5811654aff18e4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/missing_tile.png",
+   "size": 425,
+   "sha256": "4b911cf4c651fcb08cb96d73312efbc29ffe8928d3aeb8aed3f9fb484399b87b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/mycelium_side.png",
+   "size": 393,
+   "sha256": "0c2d6a90fd083048816e2e6fb7e9e9e23d587a6a245a2389651c84e612df02fa"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/nether_brick.png",
+   "size": 211,
+   "sha256": "c7ca1056eaf57c739735eeb59dcd6c7b9cb559055a48307b13764a01813c16e8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/red_nether_brick.png",
+   "size": 280,
+   "sha256": "3d612e48c23ccd520c0669fb5bc0b9605188f8d145fcd3fbd007532e39b72f31"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/scaffolding_bottom.tga",
+   "size": 1068,
+   "sha256": "0cfc532e61ae35bf3f81197ac2b90d2c554772b8b723fc9719b400dc3862213d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/scaffolding_side.tga",
+   "size": 1068,
+   "sha256": "5bfd50ca6cb8061548b49116e4fe761506c3b58b3f72c125c126743eaa7d2cb8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/scaffolding_top.tga",
+   "size": 1068,
+   "sha256": "8d4db89ef282aeda46c6fb3dd7e625e9d5521f09bcd64a6752d76d742b582ccd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/stripped_dark_oak_log.png",
+   "size": 364,
+   "sha256": "9e33a696847109050e1c48fcf53c722586d7a93f1919e18094a91bade8d1175c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/stripped_spruce_log.png",
+   "size": 387,
+   "sha256": "d761405c1dd7ba56743092df9f44019c006f80113a2c333fbcb4d47c3479c252"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/blocks/stripped_spruce_log_top.png",
+   "size": 312,
+   "sha256": "498d69f5b48b9b59bd2181a718058a6516cf41689ed2fc7468c13001dda6d317"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/armor_stand.png",
+   "size": 1133,
+   "sha256": "dc32ae12a7192031abe38c9777fc09274b1c3e7542ee61d75313028ee8ae5c4d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/axolotl/axolotl_wild.png",
+   "size": 632,
+   "sha256": "14bf3009c74a9565a78b980ff42dcfae282728d7e3ada54006286ebd0cfed323"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/chest/double_normal.png",
+   "size": 1399,
+   "sha256": "0d764da8cb6511d59f2eb8c1bb1aeb840119570f935a75e308ccaae29545979c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/chest/trapped_double.png",
+   "size": 1454,
+   "sha256": "efd79e3a13e57c75694692d91c44757db4efe61f4ecefea092437b1135ca1554"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/glow_squid/glow_squid.tga",
+   "size": 3454,
+   "sha256": "0d300f6d674dde609d6020795a140dd4c50113b18312a69b5df7b308cfe0aef2"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/armor/horse_armor_diamond.png",
+   "size": 1611,
+   "sha256": "10be7782d579a14466092b3cb75b936f3ee347a3d51c1be4ecd4e5e642bc6644"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/armor/horse_armor_gold.png",
+   "size": 1547,
+   "sha256": "b52636a67b00e5c46f1cd08d1e0d5d38c9add3aa7ffba466a2a5696d68065694"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/donkey.png",
+   "size": 1940,
+   "sha256": "f4cb86400a0868996e1569a8f883fd08a225aca693f2413f141d7e41048eaef3"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/horse_markings_blackdots.png",
+   "size": 1911,
+   "sha256": "a6692faaa7f172b257a95f37eef2b8e32d1b120e6b676be86a90798251699dda"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/horse_skeleton.png",
+   "size": 2450,
+   "sha256": "3f5a94eca381886535e26365387ae805120c8db114611593fcbafb35351caddb"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/horse_zombie.png",
+   "size": 2955,
+   "sha256": "f5fba63fc8486f1de2e9af6180657d482e192b85864d2fd5d2f3d45af348c639"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/horse2/mule.png",
+   "size": 1926,
+   "sha256": "fba1581b3c047ed90b09b9bf4ab3bc0f41ac2b4846a883fd7af66ef1e69b6aea"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/illager/evoker.png",
+   "size": 1239,
+   "sha256": "e4ddd83213f058ffe8be39e86c334844675c2884515c2a1af830d009bc33bb1f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/llama/llama.png",
+   "size": 1553,
+   "sha256": "e6b371c3130033070cf4a8631eaca705fe10176363ce16ec823609b7b1d38110"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/llama/llama_brown.png",
+   "size": 1737,
+   "sha256": "4049c3f15589a2cf9e7e1a9dd90ce8eecac15288c37e190eca0dde0074b08c76"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/llama/llama_creamy.png",
+   "size": 1553,
+   "sha256": "e6b371c3130033070cf4a8631eaca705fe10176363ce16ec823609b7b1d38110"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/llama/llama_gray.png",
+   "size": 1645,
+   "sha256": "963deb17c1655b01454029a0e36d5e1d6ecb24256dfc9fa6294ad605f381274c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/llama/llama_white.png",
+   "size": 1669,
+   "sha256": "fc757ce330c29bc68385f77f0f805c43c0b67e655958b4736052707a638af583"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/parrot/parrot_blue.png",
+   "size": 681,
+   "sha256": "b20986ec3ad2a7a4b619bec96710a9b9dc6e795574ae2013b4838230bf1a865f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/parrot/parrot_green.png",
+   "size": 600,
+   "sha256": "2bf7a9b29d7e43b608d1b36c5508f4d60e5f8c414e716da2814d1ae76e5c0af0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/parrot/parrot_grey.png",
+   "size": 457,
+   "sha256": "9ff6870ab80e25121d80fc9a2c017a99a39a2de52ef7cc57f31c69f7a7285da9"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/parrot/parrot_red_blue.png",
+   "size": 736,
+   "sha256": "bb555fa17c8faef38d92adddcce65fadc90bcebca035a60ae0d8529d3b6376a7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/parrot/parrot_yellow_blue.png",
+   "size": 685,
+   "sha256": "1213f27309ad8eb84399bcd5eae2a292b1c0878414ff2576e5fcb7c12cb15380"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/vindicator.png",
+   "size": 1547,
+   "sha256": "b94ff8e83860add2bf6d6d298f5e930c9e9dfceff25166d6b2004551d5981f04"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/witch.png",
+   "size": 1545,
+   "sha256": "aa10c8b76a5c0d05a65509efefb98c972aea03c2065fc215153d28fe844336bc"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/wither_boss/wither.png",
+   "size": 1113,
+   "sha256": "b23dbda4e799f467b2ae9fea04854305ac88659345727b3a63d4d2180b5b724b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/wolf/wolf_tame.tga",
+   "size": 8236,
+   "sha256": "d73a3819d2414b573aee2e17543c68e3213dff1c68cde76150f28e2e84e2e19b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie/drowned.tga",
+   "size": 7268,
+   "sha256": "02d795060a8241373d5287345a5c935f411eb0c3838d9ebd1738df28680fc092"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/armorer.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/butcher.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/cartographer.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/cleric.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/farmer.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/fisherman.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/fletcher.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/leatherworker.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/librarian.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/nitwit.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/shepherd.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/stonemason.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/toolsmith.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/entity/zombie_villager2/professions/weaponsmith.tga",
+   "size": 16402,
+   "sha256": "0cb773162cee6ac82349894f87c77be6531104ec500f247ed61d78a5eb52f3b8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/environment/clouds.png",
+   "size": 7880,
+   "sha256": "f19b2f3a483af3a67568dfed4387c7b59fed215edf1cb02bef0470f2b72982a0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_black.png",
+   "size": 358,
+   "sha256": "76a7164623a5fc64acfefab8fb14898686dfd65475b51e9b04f51ba39368437e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_blue.png",
+   "size": 429,
+   "sha256": "49116ea8d9244e197af1fe3e8466678376e94cf4dba33569ec0b888ec9b79914"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_brown.png",
+   "size": 441,
+   "sha256": "304fffd9b0c6676c1c6fab0455716a15efb60a10d020d1ad4a67340048f2a052"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_cyan.png",
+   "size": 421,
+   "sha256": "8161a278ea6e04be04dd1984496b17014fb03808a48df7ee87d440307dfa1ade"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_gray.png",
+   "size": 405,
+   "sha256": "db2526eb0ab518165515f263ff39b1ffa89b46b7ee61126c425bbb331c17f56b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_green.png",
+   "size": 447,
+   "sha256": "cbfbdcb9647158f9ec29ab2780a9448c1bd5eea6029e10fc18386adc94709e06"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_light_blue.png",
+   "size": 435,
+   "sha256": "d2cb5782d5d0b6416bb8ab78cef361e2d1cd539534c63d850ca3762d652afe4e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_lime.png",
+   "size": 451,
+   "sha256": "e6339126b344e38bb65b845bf99e87ec2c76f8d4c4d17f769390d551c58bdb1c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_magenta.png",
+   "size": 448,
+   "sha256": "4cb8cc1492319903d2d5aa82bca51f86360737bf8945aa5a8ec2ceaedbc9f784"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_orange.png",
+   "size": 451,
+   "sha256": "07355a9e4e74a7206f5b681ec72c013407b2d198c50b07adb8b7caf121c01e0b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_pink.png",
+   "size": 416,
+   "sha256": "a320eaf0a9ec727ac4264b719ec1c140a5dfb4a2287c34388280abf8e4f37979"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_purple.png",
+   "size": 434,
+   "sha256": "3434c289f64026fd4c9d460d3ce4fbf3be4effb7ee7adf1bcc034e18fc437d7f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_red.png",
+   "size": 412,
+   "sha256": "4b4c85a30400f4e296835292fa5e1fba36a3a28cd1d8a0d27afab9c1c7315b4d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_silver.png",
+   "size": 397,
+   "sha256": "66da58b46bd4f281281a02f76147c43bf360cd96a33d353ccc5608c1445e6cd6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_white.png",
+   "size": 391,
+   "sha256": "585ec8186cbeec6d518255179b568453613e4d0c9f9d64a5d9b69cde2065e623"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/bed_yellow.png",
+   "size": 423,
+   "sha256": "89ef1e56d8eb3a2004e63636a5e8e6f641e02d73d3aec21454978e37f3721ca5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_acacia.png",
+   "size": 322,
+   "sha256": "a03b43d32853934cfe98e08e705821434e85508105adf8acbcc5b8cbaa608f4d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_birch.png",
+   "size": 319,
+   "sha256": "f039860bb4bb24fe237fedab67e1464e3251b8ef3273133ec6c51c7e6ae04f8b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_darkoak.png",
+   "size": 310,
+   "sha256": "64d6c80ea7f9c6f98e67602cfddc4e631a7ebde5288596014575a17307275af9"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_jungle.png",
+   "size": 316,
+   "sha256": "9e7f3a88d22bcdfbcd57fb2da8b9555e8a7ab5bd63d11007f01d70d02ba86da7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_oak.png",
+   "size": 319,
+   "sha256": "ef3e9eac9f4a464fd9ca5ff034a6c2c67a39f48df9e4f41677a92d367aef3ad6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/boat_spruce.png",
+   "size": 308,
+   "sha256": "d3102306200ba12d19917e5caca5e21ab4feaf4c2a35ff2135500a6492c12c1e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/campfire.png",
+   "size": 272,
+   "sha256": "f4aabc9240e1fb3178491af90125eb30cd30dbf3e578d9aa64c655de98df6e2b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_acacia.png",
+   "size": 143,
+   "sha256": "b71e477f4f49232ecb448d964627d33920c28fe4c4fee7bc4abb288125bbf1b0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_birch.png",
+   "size": 173,
+   "sha256": "f0bfa5253b0e5ac59eefa7758a6118c4555b3bc2d83f0bc7a2fce6736e7d8a5b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_dark_oak.png",
+   "size": 149,
+   "sha256": "5a28d6ea40cd99a9034be60a33294d7eb019dbaab0fa782df092bc53ace99576"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_iron.png",
+   "size": 153,
+   "sha256": "9c0f2a2d215eed68a4ca3355b6ce56c2110886529bc5ef1fb8d115712e942f6a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_jungle.png",
+   "size": 149,
+   "sha256": "1af15ece3b3729606f891997a91db1afbc9f44ed9bfc1bb41e7a7b21aa2e22d2"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_spruce.png",
+   "size": 145,
+   "sha256": "985667f8ee4f4be4334913fd9b26b6807f8503a0cb2c9762ef88da17108a7094"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/door_wood.png",
+   "size": 159,
+   "sha256": "8a8563eb781ff6b71c07320af1c637a4b98308997c24fe87673e9f6fb41e0887"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_black_new.png",
+   "size": 275,
+   "sha256": "0011622b00ffbd8fe67d6fc2463dbd3aa1eaca4fc9ac283e193bbb2d510602a1"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_blue_new.png",
+   "size": 362,
+   "sha256": "e2fa4b75f0708b139f778720aead824775f379750411f8d3a6093c9960927347"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_brown_new.png",
+   "size": 311,
+   "sha256": "873fba22a90ca553c7bfbdb6d4738bb715586c332a501c3272a787db588e697b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_cyan.png",
+   "size": 236,
+   "sha256": "a56afb69ff745f5389fcfdfccfaf790d1a9119801c13b562d62638dda858956a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_gray.png",
+   "size": 211,
+   "sha256": "2343dfa862babf796b3a90a6d7cc41a47647b6070f9e39e5eb056eb50b804b67"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_green.png",
+   "size": 219,
+   "sha256": "9ecf5764853d6c45b6a12040f48307c6bddb57dcd0fd290edb1b9193ed95056c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_light_blue.png",
+   "size": 207,
+   "sha256": "9fd8d56293f433adb057a543a48da3e4cc35fc667903d9074317bdc6c64664ba"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_lime.png",
+   "size": 207,
+   "sha256": "3c1768df8fb6cbb453f41cfe193ade7b7909f2957411eed334d118842ecb0c16"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_magenta.png",
+   "size": 209,
+   "sha256": "a82488c495b8ea1fe8bb9c8f9dffcb51282d5e2674d2761873f22ab365ad99bf"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_orange.png",
+   "size": 224,
+   "sha256": "94cdbfa03a99f216fc981a4ea58ec7aef4b979cfa2967f34d1e9cebeb22f3cab"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_pink.png",
+   "size": 210,
+   "sha256": "061ca4d1069c5e41aa180756bd9bd2b05c33ac425c47cdd2df4772364c1d210a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_purple.png",
+   "size": 209,
+   "sha256": "9f22b01a52e810e7b6d927e16dedf4f8dcf84224f5fad46d0f22bb378ca22d9c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_red.png",
+   "size": 223,
+   "sha256": "57dc9b0347377324ea1ae18e898780aadfb13cc5e09fe3f9de15c2ce6d1661f8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_silver.png",
+   "size": 217,
+   "sha256": "69d53f2271f4b2cd6936660f0622ee6707d9c1f7b7b615fb80329d6950d06e9e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_white_new.png",
+   "size": 328,
+   "sha256": "8812f28b7c6ea9a4cc30573c1b1ce30950f5f121aa61f52f5595f5086bb1e786"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/dye_powder_yellow.png",
+   "size": 224,
+   "sha256": "c7e220837544d39950301bc0e0db95c5b678c38a6195c3bfaa3ab5d6cc828805"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/glow_item_frame.png",
+   "size": 293,
+   "sha256": "36fa54fe617da52969a8448fef9f6080e1041fc376532f2c610dcc1f36456ff2"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/item_frame.png",
+   "size": 310,
+   "sha256": "b1690a007baf72f76d2ec23c07826be4455dc525f7d8cb43e8f76c443a0202eb"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/lodestonecompass_atlas.png",
+   "size": 488,
+   "sha256": "e1d59a2b93e5d6e9f4cc09c59ea3c241f6ee098c2c1e6be4ad9c16354ede1828"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/lodestonecompass_item.png",
+   "size": 255,
+   "sha256": "f1c2834124919d179bb7808a346f83ef8823e4fc51839aa02a7e3b23e04886f4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_empty.png",
+   "size": 206,
+   "sha256": "8186419439c1451085c5e31af97cee198ac62d610f7afd6e477267714d7e4224"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_filled.png",
+   "size": 227,
+   "sha256": "94392e9229635f0e21a6d6c87e077d3aa21c6bb929d7ccfe006f0f7a5ebb2b53"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_locked.png",
+   "size": 421,
+   "sha256": "2417546a7d6fb88d7e762174e7d016e3738b4722938208f2be8e70e61f26cdd0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_mansion.png",
+   "size": 227,
+   "sha256": "2ef261f23b4ac9f509a6456275417123a95be96703cfa3a4d03957dfeee9379b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_monument.png",
+   "size": 227,
+   "sha256": "9063fd62afb38f4be632a3882a347b4691dd45982614d29869908d4e01be32b4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/map_nautilus.png",
+   "size": 227,
+   "sha256": "003ece5fc3ee7a3258d5e8460b32033f15f66e2806827d3ebe6f50ae117dba7e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_blindness.png",
+   "size": 296,
+   "sha256": "45eda32f8cebdb7a3e32bed0157ebb96d14c7dfb9e8ded977ae29b0d51495cc1"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_damageBoost.png",
+   "size": 297,
+   "sha256": "07173a4c9aaa58427423a52e784e6870a890cd1ac8b4dd6e9f73b589bdff169b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_drinkable.png",
+   "size": 298,
+   "sha256": "a675f428fadc3ddc67eee5e4aa37f403d93667fb824c92a6a62736f1c477b009"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_fireResistance.png",
+   "size": 299,
+   "sha256": "a49f0a5d73d7a6f26f436b0faf2d24bce48022440737493da914cb13af4a194b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_harm.png",
+   "size": 295,
+   "sha256": "8807caec19c60cc6f3dcaeb60d3d5b58eb02d34b28ada705629fb12ce923a79e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_heal.png",
+   "size": 298,
+   "sha256": "a6742b5b50c5cc355928de926a7aa01169b0a4eed3c7f0c543998b19e05152b5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_invisibility.png",
+   "size": 298,
+   "sha256": "8b4383bbc4691dcf24f6037ac78842f070ad021b4de468028cda8df4ffa73eb5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_jump.png",
+   "size": 298,
+   "sha256": "c24a30a616b4b44377ea1eb379a099a6b5edfcd442d80d6b65ea317635b08843"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_levitation.png",
+   "size": 294,
+   "sha256": "cfdc7973939283c79848abed23c4afae92b57a558094ded74485815fbee43975"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering.png",
+   "size": 273,
+   "sha256": "eb697ba8e59e6ecce67ffd277ef80f0068eecbeb27c07a9a09e806de8e6e3742"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_damageBoost.png",
+   "size": 272,
+   "sha256": "40c3e6e83e1ce2c8296ea93014447c452f96962dc91f7f058a81b6c3247cc160"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_fireResistance.png",
+   "size": 274,
+   "sha256": "6f1e5f8682667d0b812bd557d6360e583161b71127760cded3996692b3995dbf"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_harm.png",
+   "size": 270,
+   "sha256": "73d21e059263b8b9828fbfb37afa0d51ac9d275f6f838bb446b648c7ff1d063f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_heal.png",
+   "size": 273,
+   "sha256": "8db89f21fceb1a4fa3f78ca9a3e31dc67275dcc7fef9385456bea773cd2659d6"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_invisibility.png",
+   "size": 272,
+   "sha256": "9a24d74f21923faedbbdda7fcf8bfded2d62f52c5f6a11de7c870948de763828"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_jump.png",
+   "size": 273,
+   "sha256": "5dc7a7ec592b5498bf4ea80ba02fc4038e702a48a98505c15d82bf411b2ecff0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_luck.png",
+   "size": 288,
+   "sha256": "783cf57abd8f43326b3c338e7de09305b760a9c3ec07760283bbd7573e5dbf97"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_moveSlowdown.png",
+   "size": 272,
+   "sha256": "06e2616eb8323b781da96438b70e5073633f5efa15ebb72643971dbea9d124fa"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_moveSpeed.png",
+   "size": 272,
+   "sha256": "69805bcb681068907efc29f1e56656e3cf97bfac37b21d88425ed04b5d3a8d1b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_nightVision.png",
+   "size": 272,
+   "sha256": "6f8d7135ba3f7a612ee4cec234aa5587e96c81ee041cbf4da333de958d273572"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_poison.png",
+   "size": 272,
+   "sha256": "e8eafa0a86601704324efbe56c9fd702bd5db4aa38ef85911b9e8315241c6dee"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_regeneration.png",
+   "size": 273,
+   "sha256": "886e1298bfc42215d14dc2ae3133c6bc3e4932042c270cf9f593e3019745af23"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_slowFall.png",
+   "size": 270,
+   "sha256": "587b47575a26b0b634285665da35e9e8bc6e31e65bfe3b9504e96027a72b22db"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_turtleMaster.png",
+   "size": 272,
+   "sha256": "54def22035c83977476d9c4ea3bb61b97985e6c4ee3a25713cc880dd75faaea4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_waterBreathing.png",
+   "size": 272,
+   "sha256": "e30834342bcd3bdea49eb11a9e934c9f6d59ad1335b10a62243af34e986f35ff"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_weakness.png",
+   "size": 271,
+   "sha256": "cb51db5015525898c58dfe8715edcb010d85e374d113c6fec15144fa31418358"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_lingering_wither.png",
+   "size": 271,
+   "sha256": "bcd45465c3c2fefa4db228b86761ba533a4862228ba1e68a417bb0debdb1cc5a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_moveSlowdown.png",
+   "size": 298,
+   "sha256": "8f48519c608abb9bb947a679bf8a02a5b0c42fffd4113cf2b3bb196dc5b3aead"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_moveSpeed.png",
+   "size": 298,
+   "sha256": "c5596a1003a2193c58ec3315af74756a2d3ed441ba96356007cb8dc4de33c798"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_nightVision.png",
+   "size": 298,
+   "sha256": "dfd20602703ca625a1cc93cb2dba6712812fbb8e81662d08708bf82a049a0c9e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_poison.png",
+   "size": 297,
+   "sha256": "238d62246795a4bdfed0f1647f0b68c055117a543bb7f4819d6afa06f14ab80f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_regeneration.png",
+   "size": 298,
+   "sha256": "5633017430f05e05f403b77a6d4a78d562116756629af6d59f63a2a602d6ad49"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_resistance.png",
+   "size": 297,
+   "sha256": "8768c68d0fd6e45113d7f6a2057e3b439e6ddc5ccc5d19e419e9ac5159da52ef"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_saturation.png",
+   "size": 298,
+   "sha256": "a6742b5b50c5cc355928de926a7aa01169b0a4eed3c7f0c543998b19e05152b5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_slowFall.png",
+   "size": 297,
+   "sha256": "5f1c67aa7b9873f54d0b7def24a923ff1b22ee610f684a11a8c0d34fb9db185f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash.png",
+   "size": 294,
+   "sha256": "efee73644f699b4593d46b3bc529562d875fc3bd3e1a93e703338f264e8e4c84"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_blindness.png",
+   "size": 292,
+   "sha256": "50bfbef10d1bbd371d8acc75b7c317a35c0fe5467e9e061a40a9d06f723e3675"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_damageBoost.png",
+   "size": 293,
+   "sha256": "8ec6d07f769c457eed955d32b1634e5a91bd2dedda843f8b836a0d0a20dce4a7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_fireResistance.png",
+   "size": 295,
+   "sha256": "346c784c58b422ef5587b6c588a2a2c1bf40b8a7250266f1ecdedda51296f5a4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_harm.png",
+   "size": 290,
+   "sha256": "fd1785387b8be6026ec9ca8136c6469a2ff87076231b6ca595c72b9055dffaf0"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_heal.png",
+   "size": 294,
+   "sha256": "9cee809fafdb1c3d0753e5aa6e9fe86d7c56e2ec9cb0c622ee21ccb2e91d4e2c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_invisibility.png",
+   "size": 293,
+   "sha256": "78a88ae0d52358f124bce4e0895c44cd6045c3a47826ac281814d56f2a1987a7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_jump.png",
+   "size": 294,
+   "sha256": "91cac4100f5878a9d611772f29583282efadb33e9819017981d24d4438fed66d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_levitation.png",
+   "size": 294,
+   "sha256": "bff7145b895b7d3849e32088954c328c0d94c0e64e1bd25b287fc6fc1b2ea0a5"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_moveSlowdown.png",
+   "size": 293,
+   "sha256": "cdd6fc9a4bbb82012e39438ffd9f00414f83895d29940ea1fe23f54b7d79671d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_moveSpeed.png",
+   "size": 292,
+   "sha256": "a50aad6a7a6f9f88a9089e8427a9ca49ccd9e6f6b3a8a2ed753fa33c69338c69"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_nightVision.png",
+   "size": 293,
+   "sha256": "a6ebd4ba1ae46a48f58c546c21147e98a51c67974a12d0f85663534a62385203"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_poison.png",
+   "size": 293,
+   "sha256": "2b98d802308af865dc2f1c5036e25b58c45da7129c89e5afc37cb482c7672c07"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_regeneration.png",
+   "size": 294,
+   "sha256": "647be3d1ae033888bb9e45ccca8ba7f593be40ab9cdd978205454993387686bd"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_resistance.png",
+   "size": 293,
+   "sha256": "bb553c0dcb38cea268f6fc881d80e88b0b3f2189e8706abe837a8dc550feef9e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_saturation.png",
+   "size": 294,
+   "sha256": "eb92bd3d66e74922a03b121093901ea241cf752cf040d9354d5706a9701419d8"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_slowFall.png",
+   "size": 291,
+   "sha256": "a17818f6ad7e541193a113a15e3dc3fa221874b3f46a0ae97a85dc90e718e1ac"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_turtleMaster.png",
+   "size": 292,
+   "sha256": "f8b041f676837c70854ea1bf837f373a712cfc0db559f2478f5b8bc578f8f520"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_waterBreathing.png",
+   "size": 293,
+   "sha256": "1c631e6ebef278409438812bd926e36e73707ac4cfe8e46a29745d6fd0345aaf"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_weakness.png",
+   "size": 292,
+   "sha256": "cc2fad1275245a75d76ebb8eb5304a83d45efb137e6f74f3bf5dbfff9fe928cb"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_splash_wither.png",
+   "size": 292,
+   "sha256": "d83cbd6ae1d58bb385971dc8c3605fbe7925270e79107aaad88d17f8bdaa3193"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_turtleMaster.png",
+   "size": 297,
+   "sha256": "b8151ebd9bea74d26ae128d06b3148593c5044f42545c0de50d7717cdb56a92c"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_waterBreathing.png",
+   "size": 298,
+   "sha256": "6403c3e3462609c4c3b760b9e4c62897c48393b325a95c202acef9f82fed9079"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_weakness.png",
+   "size": 294,
+   "sha256": "2b1e27f84b6f8f08ecee0e48da6058e4d456df883d9256d71fc60cc31378de82"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/potion_bottle_wither.png",
+   "size": 294,
+   "sha256": "006d081c7d73b237bedc9e46ebe8f8650c651ee701a6bdaf382ff4864ca6681d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/seeds_beetroot.png",
+   "size": 179,
+   "sha256": "ae245013b9bd693498f7ec5089857450b29df13b05941343b60330b629843e81"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/seeds_melon.png",
+   "size": 176,
+   "sha256": "070c76c7eeacabe3147e88517af106b4a7b5e61d92c1cb6b08e64130b64d456f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign.png",
+   "size": 346,
+   "sha256": "55ba57e2f832a5f0134e76b3c6f19e3982817cb178c5de10c4884502733fc14b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_acacia.png",
+   "size": 333,
+   "sha256": "5bb7997dc37ff904cfa76682b6cc82fd326b1658dc2bd962efbe87d8a523850e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_birch.png",
+   "size": 333,
+   "sha256": "cca9e0a75d0aec3aa82e900a8495e17c9d2ff1e10c39a2fd65167db6abd3d416"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_crimson.png",
+   "size": 345,
+   "sha256": "6de8071bbc7b95bc7ad58e7bc23589500f4ffc57522c5e9fcf3af9f5ae59b1da"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_darkoak.png",
+   "size": 334,
+   "sha256": "abce1fdea391c7143beee0062e1480c62988d8dcf5a1f9d46905f4d6fc43b6ad"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_jungle.png",
+   "size": 334,
+   "sha256": "673ada8f50bdb01b6d33bf5217539731733c4e4e7f495b4fd9bf7dc2adde006b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_spruce.png",
+   "size": 328,
+   "sha256": "3b893ebe80c38b3797e063df6c27e69bdc0f128a713fb37e99c6980b04399730"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/sign_warped.png",
+   "size": 355,
+   "sha256": "ce35e3cefdf20a8ba1e44c80f69046d89ec77e4f2156fd3ebe94181f26379d0d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/soul_campfire.png",
+   "size": 276,
+   "sha256": "eaf646497c2a50fdbbb4e07235c8551495badd7947bf62d90111b2b5f1ccd23b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_fireres.png",
+   "size": 267,
+   "sha256": "80a4b103b25a60d0be63b55e692e91b08356479d02527d1a7ef82bcb458766c7"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_harm.png",
+   "size": 264,
+   "sha256": "cfd2c79a2004844d51583e9e4d08cc615164e8dd98a439a81cd5312296309c9b"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_healing.png",
+   "size": 267,
+   "sha256": "664881877cd667bb85518c9d8db1eecffe53a276c881212790e0aa3627d1fdc4"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_invisibility.png",
+   "size": 266,
+   "sha256": "8710a9e60599fd70fe9f207c48deefc79f53fc9418fb5354d6d75cb96c60ea08"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_leaping.png",
+   "size": 267,
+   "sha256": "390f6542495a94a4c362418c5b800c67a8c86f3afff374be068676d2fe95cc54"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_luck.png",
+   "size": 265,
+   "sha256": "3a548fb4fbeb796f992271b8a3eb05db348e1e97e67a09da8d97908d5efcb132"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_nightvision.png",
+   "size": 266,
+   "sha256": "68b9c27a084938bcecc88100cfdc928e9912fa264cd3db155805a4b966058372"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_poison.png",
+   "size": 266,
+   "sha256": "a2be565294f8f1e55d3c60dcb723af7fe02524a85ffb03f5e8085c60bb36ac45"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_regen.png",
+   "size": 267,
+   "sha256": "27ffc6b91e05d9111185fe32eb99ddb1ef29d2aa71a4428bb2ca1f8011f96b1f"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_slow.png",
+   "size": 266,
+   "sha256": "ae9af6753280980729ee6f8f53c98f7dd2ad44369ef1652fd8237ad8e756f14d"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_slowfalling.png",
+   "size": 298,
+   "sha256": "1665eb5543244a59ba6ee9d11e501f007dcea2206c40324f4964083421516a1e"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_strength.png",
+   "size": 266,
+   "sha256": "cb9c1bf65dd2272df9ab79d2041ad69af35d0e9cf275dbba364998ce82166bf2"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_swift.png",
+   "size": 267,
+   "sha256": "4df454ceca32fc32753ca07667b850ae77547bef5dc90aa23698932023b323c1"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_turtlemaster.png",
+   "size": 294,
+   "sha256": "e786f3b964b6845ad0304e80cc6dad0f1dc650869b61afa3720c1390aace5052"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_waterbreathing.png",
+   "size": 266,
+   "sha256": "189b9afc6811ca35147c1d16ff294b027690b05fd1b13310e3ee4b732152004a"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_weakness.png",
+   "size": 266,
+   "sha256": "6b8d072cd5b610dbc6fdb2be4e6ef52686c4b9f8f6c080c60fe212894e0c35af"
+  },
+  {
+   "source": "1.18.0",
+   "path": "textures/items/tipped_arrow_wither.png",
+   "size": 261,
+   "sha256": "cab8ca85043cba8bf8418195304395eab47d0d95baa144cbdabf9b0588a92b8f"
+  },
+  {
+   "source": "current",
+   "path": "animations/player_firstperson.animation.json",
+   "size": 12942,
+   "sha256": "a64411edd536f9497fb9b5758b18cee7ba7aefd9e792716e30a18d7e92687847"
+  }
+ ]
+}
