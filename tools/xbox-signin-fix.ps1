@@ -1,18 +1,19 @@
 <#
 Gets Xbox sign-in working again while some of Microsoft's sign-in servers are down.
 
-Before Windows shows the Microsoft login page it needs two services:
+Signing in needs two services:
 
-  title.mgt.xboxlive.com    a public list of which Xbox services exist
+  title.mgt.xboxlive.com    lists of which services Windows and each game can sign in to
   device.auth.xboxlive.com  signs the PC in
 
 DNS gives out one server at a time for each, and during an outage it can keep giving out servers that hang. This script
 points both names at itself with lines in the hosts file and passes each connection on to whichever of Microsoft's
 servers answers first. Those connections stay encrypted between Windows and Microsoft, so it can't read or change them.
 
-If no title.mgt server answers, the script sends Windows a saved copy of Microsoft's public list. Windows only accepts
-that from a trusted certificate, so the script makes one on this PC that is valid for that single name for a few hours
-and can't be used to sign others. No account details are sent to that address.
+If no title.mgt server answers, the script sends Windows saved copies of Microsoft's lists. Windows only accepts them
+from a trusted certificate, so the script makes one on this PC that is valid for that single name for a few hours
+and can't be used to sign others. The request for a game's list includes an Xbox sign-in token. When the script answers
+that request itself, it ignores the token: it isn't saved, shown or sent anywhere.
 
 The hosts lines and the certificate are removed when the script finishes, when its window is closed, or at the next
 sign-in to Windows.
@@ -120,15 +121,16 @@ public class XboxRelay : IDisposable
     readonly string[] servers;
     readonly int rounds;
     readonly X509Certificate2 certificate;
-    readonly byte[] savedList;
+    readonly byte[] savedList, savedGameList;
     public int Connected, Unanswered, AnsweredLocally;
 
-    public XboxRelay(string address, string[] servers, int rounds, X509Certificate2 certificate, string savedList)
+    public XboxRelay(string address, string[] servers, int rounds, X509Certificate2 certificate, string savedList, string savedGameList)
     {
         this.servers = servers;
         this.rounds = rounds;
         this.certificate = certificate;
         this.savedList = Encoding.UTF8.GetBytes(savedList);
+        this.savedGameList = Encoding.UTF8.GetBytes(savedGameList);
         listener = new TcpListener(IPAddress.Parse(address), 443);
         listener.Start();
         var accepting = Accept();
@@ -171,7 +173,7 @@ public class XboxRelay : IDisposable
         }
     }
 
-    // Finishes the connection here and sends the saved list, or an error for anything else that was asked for.
+    // Finishes the connection here and sends a saved list, or an error for anything else that was asked for.
     async Task AnswerLocally(NetworkStream local, byte[] hello)
     {
         using (var secure = new SslStream(new Replay(hello, local)))
@@ -180,8 +182,11 @@ public class XboxRelay : IDisposable
             var reader = new StreamReader(secure);
             var request = await reader.ReadLineAsync();
             while (!string.IsNullOrEmpty(await reader.ReadLineAsync())) { }
-            var known = request != null && request.StartsWith("GET /titles/default/endpoints");
-            var body = known ? savedList : new byte[0];
+            byte[] body = null;
+            if (request != null && request.StartsWith("GET /titles/default/endpoints")) body = savedList;
+            if (request != null && request.StartsWith("GET /titles/current/endpoints")) body = savedGameList;
+            var known = body != null;
+            body = body ?? new byte[0];
             var head = Encoding.ASCII.GetBytes("HTTP/1.1 " + (known ? "200 OK" : "503 Service Unavailable") +
                 "\r\nContent-Type: application/json\r\nContent-Length: " + body.Length + "\r\nConnection: close\r\n\r\n");
             await secure.WriteAsync(head, 0, head.Length);
@@ -388,6 +393,28 @@ $savedList = @'
 "RootCerts":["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"]}
 '@
 
+# Microsoft's answer to https://title.mgt.xboxlive.com/titles/current/endpoints for Minecraft on 23 December 2026.
+# The request doesn't show which app is asking, so every app gets this list. The Xbox app signs in with it too.
+$savedGameList = @'
+{"EndPoints":[
+{"Protocol":"https","Host":"payments.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://payments.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"payments-dev.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://payments-dev.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"payments-stage.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://payments-stage.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"minecraft-int-wallet.commerce.gameservices.com","HostType":"fqdn","RelyingParty":"https://minecraft.commerce.microsoftstudios.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"minecraft-wallet.commerce.gameservices.com","HostType":"fqdn","RelyingParty":"https://minecraft.commerce.microsoftstudios.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"*.api.projectdenali.microsoft.com","HostType":"wildcard","RelyingParty":"https://minecraft.remix3d.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"*.remix3d.com","HostType":"wildcard","RelyingParty":"https://minecraft.remix3d.com/","TokenType":"JWT"},
+{"Protocol":"https","Host":"pocket.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://pocket.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"pocket-dev.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://pocket-dev.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"pocket-stage.realms.minecraft.net","HostType":"fqdn","RelyingParty":"https://pocket-stage.realms.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"multiplayer.minecraft.net","HostType":"fqdn","RelyingParty":"https://multiplayer.minecraft.net/","TokenType":"JWT"},
+{"Protocol":"https","Host":"multiplayer.mojang.zone","HostType":"fqdn","RelyingParty":"https://multiplayer.mojang.zone/","TokenType":"JWT"},
+{"Protocol":"https","Host":"*.playfabapi.com","HostType":"wildcard","RelyingParty":"https://b980a380.minecraft.playfabapi.com/","TokenType":"JWT"},
+{"Protocol":"http","Host":"*","HostType":"wildcard"},
+{"Protocol":"https","Host":"*","HostType":"wildcard"}
+]}
+'@
+
 function Test-Enter {
     try { while ([Console]::KeyAvailable) { if ([Console]::ReadKey($true).Key -eq 'Enter') { return $true } } }
     catch [InvalidOperationException] { } # no keyboard attached
@@ -407,8 +434,8 @@ Start-Process $powerShell -WindowStyle Hidden -ArgumentList "-NoProfile -Executi
 
 $device = $title = $null
 try {
-    $device = New-Object XboxRelay($deviceRelay, $deviceServers, 3, $null, '')
-    $title = New-Object XboxRelay($titleRelay, $titleServers, 1, (New-TitleCertificate), $savedList)
+    $device = New-Object XboxRelay($deviceRelay, $deviceServers, 3, $null, '', '')
+    $title = New-Object XboxRelay($titleRelay, $titleServers, 1, (New-TitleCertificate), $savedList, $savedGameList)
     Set-HostsLines "$deviceRelay $deviceHost", "$titleRelay $titleHost"
     Write-Host 'Ready. Keep this window open, then open Minecraft and sign in.'
     Write-Host 'If sign-in fails, try it again: some attempts still fail while the servers are overloaded.'
