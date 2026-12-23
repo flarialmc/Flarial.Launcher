@@ -39,6 +39,9 @@ $certificateName = 'CN=Flarial Xbox sign-in fix'
 $hostsFile = Join-Path $env:SystemRoot 'System32\drivers\etc\hosts'
 $powerShell = Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe'
 $runOnce = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce'
+# the clean-up runs from this copy, because the original can move or be changed. Only administrators can write here.
+$cleanupFolder = Join-Path $env:ProgramFiles 'Flarial Xbox sign-in fix'
+$cleanupScript = Join-Path $cleanupFolder 'xbox-signin-fix.ps1'
 # keeps every byte of the hosts file as it was, whatever its encoding
 $bytesAsText = [Text.Encoding]::GetEncoding(28591)
 
@@ -79,6 +82,14 @@ function Remove-Fix {
         }
     }
     Remove-ItemProperty -Path $runOnce -Name 'FlarialXboxSignInFix' -ErrorAction SilentlyContinue
+    Remove-Item $cleanupFolder -Recurse -Force -ErrorAction SilentlyContinue
+}
+
+# Keeps the window open long enough to read why the script stopped.
+function Exit-WithMessage([string]$message) {
+    Write-Host $message
+    Read-Host 'Press Enter to close' | Out-Null
+    exit 1
 }
 
 $identity = New-Object Security.Principal.WindowsPrincipal([Security.Principal.WindowsIdentity]::GetCurrent())
@@ -421,18 +432,25 @@ function Test-Enter {
     return $false
 }
 
+$onlyCopy = New-Object Threading.Mutex($false, 'Global\FlarialXboxSignInFix')
+$first = $false
+try { $first = $onlyCopy.WaitOne(0) }
+catch [Threading.AbandonedMutexException] { $first = $true } # the last copy was closed
+if (-not $first) { Exit-WithMessage 'The Xbox sign-in fix is already running in another window.' }
+
 Remove-Fix
 $ownEntry = "(?im)^[ \t]*[0-9a-f:.]+[ \t][^#\r\n]*($([regex]::Escape($deviceHost))|$([regex]::Escape($titleHost)))"
 if ($bytesAsText.GetString([IO.File]::ReadAllBytes($hostsFile)) -match $ownEntry) {
-    Write-Host "Your hosts file already has its own entry for $deviceHost or $titleHost. Remove it and run this again."
-    return
+    Exit-WithMessage "Your hosts file already has its own entry for $deviceHost or $titleHost. Remove it and run this again."
 }
 
-$command = "`"$powerShell`" -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$PSCommandPath`""
+New-Item $cleanupFolder -ItemType Directory -Force | Out-Null
+Copy-Item $PSCommandPath $cleanupScript -Force
+$command = "`"$powerShell`" -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$cleanupScript`""
 New-ItemProperty -Path $runOnce -Name 'FlarialXboxSignInFix' -Value "$command -RemoveOnly" -Force | Out-Null
-Start-Process $powerShell -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$PSCommandPath`" -RemoveAfterProcess $PID"
+Start-Process $powerShell -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$cleanupScript`" -RemoveAfterProcess $PID"
 
-$device = $title = $null
+$device = $title = $problem = $null
 try {
     $device = New-Object XboxRelay($deviceRelay, $deviceServers, 3, $null, '', '')
     $title = New-Object XboxRelay($titleRelay, $titleServers, 1, (New-TitleCertificate), $savedList, $savedGameList)
@@ -458,8 +476,10 @@ try {
         }
     }
 }
+catch { $problem = $_ }
 finally {
     Remove-Fix
     foreach ($relay in $device, $title) { if ($relay) { $relay.Dispose() } }
     Write-Host 'Done. Windows is using its normal Xbox servers again.'
 }
+if ($problem) { Exit-WithMessage "Something went wrong: $problem" }

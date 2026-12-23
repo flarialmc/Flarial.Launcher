@@ -62,6 +62,7 @@
     <ItemGroup>
         <AvaloniaResource Include="Resources\**" />
         <Content Include="Assets\**\*.png" CopyToOutputDirectory="PreserveNewest" />
+        <Content Include="..\..\tools\xbox-signin-fix.ps1" Link="xbox-signin-fix.ps1" CopyToOutputDirectory="PreserveNewest" />
     </ItemGroup>
 
     <ItemGroup>

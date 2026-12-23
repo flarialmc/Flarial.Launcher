@@ -95,6 +95,11 @@
                         <ToggleButton IsChecked="{Binding !PerformanceMode}"/>
                     </Grid>
 
+                    <Grid ColumnDefinitions="*,Auto">
+                        <TextBlock Text="Xbox Sign-in" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Command="{Binding FixXboxSignIn}" Classes="GenericButton" CornerRadius="7.5" Content="Fix" FontSize="16" />
+                    </Grid>
+
                     <Grid HorizontalAlignment="Left"  >
                         <TextBlock Margin="0,0,0,5" Text="Client" FontSize="22" FontWeight="SemiBold"/>
                         <Border Margin="0,0,0,5" VerticalAlignment="Bottom" Background="#FF2438" Height="3" />
